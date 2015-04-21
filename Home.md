@@ -4,12 +4,12 @@ Welcome to the Maptime Summit 2015 wiki!
 
 **We definitely need:**
 
-* Design a giant map for everyone to sign! (B+W)
+* Design a giant map for everyone to sign! (B+W) 
 * Photographer
 * Blogger
-* Greeter
-* Clean-up
-* Random task! For all of the random things that might come up.
+* Greeter (Dan)
+* Clean-up (Dan)
+* Random task! For all of the random things that might come up. (Dan)
 
 **It would be super great to also have:**
 
