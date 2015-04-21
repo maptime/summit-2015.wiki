@@ -7,6 +7,7 @@ Welcome to the Maptime Summit 2015 wiki!
 * Design a giant map for everyone to sign! (B+W) 
 * Photographer
 * Blogger (Katie)
+* Live tweeting (Katie)
 * Greeter (Dan)
 * Clean-up (Dan)
 * Random task! For all of the random things that might come up. (Dan)
