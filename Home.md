@@ -10,7 +10,7 @@ Welcome to the Maptime Summit 2015 wiki!
 * Live tweeting (Katie)
 * Greeter (Dan)
 * Clean-up (Dan)
-* Random task! For all of the random things that might come up. (Dan)
+* Random task! For all of the random things that might come up. (Dan + Bert)
 
 **It would be super great to also have:**
 
